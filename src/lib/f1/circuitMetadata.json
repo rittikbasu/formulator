@@ -859,8 +859,8 @@
       }
     },
     "2026": {
-      "lastProcessedRound": 5,
-      "lastUpdatedAt": "2026-12-01T01:37:50.775Z",
+      "lastProcessedRound": 10,
+      "lastUpdatedAt": "2026-12-15T09:54:54.289Z",
       "circuits": {
         "australia": {
           "round": "1",
