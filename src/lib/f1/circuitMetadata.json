@@ -859,8 +859,8 @@
       }
     },
     "2026": {
-      "lastProcessedRound": 10,
-      "lastUpdatedAt": "2026-12-15T09:54:54.289Z",
+      "lastProcessedRound": 23,
+      "lastUpdatedAt": "2026-12-21T20:58:18.914Z",
       "circuits": {
         "australia": {
           "round": "1",
@@ -1102,6 +1102,18 @@
           "lapRecord": "1:33.365",
           "lapRecordBy": "Max Verstappen",
           "lapRecordOn": "2025"
+        },
+        "abu-dhabi": {
+          "round": "23",
+          "statsKey": "abu-dhabi",
+          "countryName": "UAE",
+          "circuitShortName": "Yas Marina Circuit",
+          "firstGrandPrix": "2009",
+          "numberOfLaps": "58",
+          "circuitLength": "5.28",
+          "lapRecord": "1:25.637",
+          "lapRecordBy": "Kevin Magnussen",
+          "lapRecordOn": "2024"
         }
       }
     }
